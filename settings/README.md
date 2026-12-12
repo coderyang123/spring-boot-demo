@@ -1,25 +1,25 @@
-# Intellij IDEA 设置
+# IntelliJ IDEA 设置
 
 # 🔌 1.插件
 
-| 插件                               | 作用            |
-|----------------------------------|---------------|
-| `Alibaba Java Coding Guidelines` | 阿里巴巴代码规范提示    |
+| 插件                             | 作用                  |
+|----------------------------------|-----------------------|
+| `Alibaba Java Coding Guidelines` | 阿里巴巴代码规范提示  |
 | `CamelCase`                      | 变量命名风格转换      |
 | `GenerateSerialVersionUID`       | 生成实体类序列号      |
-| `google-java-format`             | 谷歌代码格式化       |
-| `Grep Console`                   | 输出日志美化        |
-| `Maven Helper`                   | 依赖冲突分析        |
-| `MybatisX`                       | Mybatis辅助     |
-| `Rainbow Brackets`               | 括号美化          |
-| `RestfulTool`                    | API接口查找       |
-| `Translation`                    | 翻译            |
-| `CodeGlance pro`                 | 右侧小地图         |
-| `SequenceDiagram`                | 显示方法调用时序图     |
-| `GitHub Copilot`                 | 代码提示          |
+| `google-java-format`             | 谷歌代码格式化        |
+| `Grep Console`                   | 输出日志美化          |
+| `Maven Helper`                   | 依赖冲突分析          |
+| `MybatisX`                       | Mybatis辅助           |
+| `Rainbow Brackets`               | 括号美化              |
+| `RestfulTool`                    | API接口查找           |
+| `Translation`                    | 翻译                  |
+| `CodeGlance pro`                 | 右侧小地图            |
+| `SequenceDiagram`                | 显示方法调用时序图    |
+| `GitHub Copilot`                 | 代码提示              |
 | `Json Helper`                    | JSON字符串格式化/压缩 |
 
-# 📄 2.全局配置 File -> New Projects Setup -> Settings For New Projects
+# 📄 2.全局配置 File → New Projects Setup → Settings For New Projects
 
 ## 2.1 代码模板
 
@@ -73,7 +73,15 @@ public class ${NAME} {
 
 ## 2.10 控制台字体颜色
 
-`21D86E` `CE5153`
+```
+TRACE #808B98 灰色
+DEBUG #42A5F5 蓝色
+INFO  #21D86E 绿色
+WARN  #F5C542 黄色
+ERROR #FF5252 红色
+FATAL #FF1744 深红色
+```
+
 ![](picture/color.png)
 
 # 🛠️ 3.项目配置 File -> Settings
